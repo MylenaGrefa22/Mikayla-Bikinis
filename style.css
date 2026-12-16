@@ -1,0 +1,698 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    background: #f3f3f3;
+    font-family: 'DM Sans', sans-serif; /* Cambia Georgia por DM Sans */
+}
+/* Barra superior */
+
+.promo{
+    text-align:center;
+    padding:15px;
+    background:white;
+    font-size:18px;
+    letter-spacing:8px;
+}
+
+.promo span{
+    display:block;
+    font-size:10px;
+    letter-spacing:4px;
+    margin-top:5px;
+}
+
+/* Header */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:20px 50px;
+
+    border-bottom:1px solid #ececec;
+}
+
+.logo{
+    font-family:'Alex Brush', cursive;
+    font-size:35px;
+    font-weight:normal;
+}
+
+.logo-container p{
+    text-align:center;
+    font-size:8px;
+    letter-spacing:2px;
+}
+
+nav{
+    display:flex;
+    gap:70px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-size:15px;
+}
+
+.cart-bag {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: black;
+    transition: opacity 0.2s;
+}
+
+.cart-bag:hover {
+    opacity: 0.6;
+}
+
+.cart-num {
+    position: absolute;
+    top: 56%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+
+/* Imagen principal */
+
+main{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:30px;
+    margin-top:30px;
+}
+
+.hero{
+    width:900px;
+    max-width:90%;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero:hover{
+    opacity:.9;
+}
+
+.productos{
+    max-width:1200px;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.producto{
+    text-decoration:none;
+    color:black;
+}
+
+.producto{
+    position:relative;
+}
+
+.producto img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    display:block;
+}
+
+.img-hover{
+    position:absolute;
+    top:0;
+    left:0;
+    opacity:0;
+    transition:0.4s;
+}
+
+.producto:hover .img-hover{
+    opacity:1;
+}
+
+.info{
+    padding-top:15px;
+}
+
+.info h3{
+    font-size:16px;
+    font-weight:400;
+    margin-bottom:5px;
+}
+
+.info p{
+    font-size:14px;
+}
+
+
+.quick-view {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 10px 18px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: white;
+    background: rgba(0, 0, 0, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    opacity: 0;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+.producto:hover .quick-view{
+    opacity:1;
+}
+
+
+footer{
+    margin-top:80px;
+    background:#f8f8f8;
+}
+
+.footer-links{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    border-top:1px solid #555;
+    border-bottom:1px solid #555;
+}
+
+.footer-col{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.footer-col:not(:last-child){
+    border-right:1px solid #555;
+}
+
+.footer-col h4{
+    margin-bottom:30px;
+    font-size:12px;
+    letter-spacing:2px;
+}
+
+.footer-col a{
+    display:block;
+    text-decoration:none;
+    color:#777;
+    margin-bottom:15px;
+    font-size:13px;
+}
+
+.newsletter{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+
+    padding:25px;
+}
+
+.icon{
+    font-size:28px;
+}
+
+.newsletter input{
+    width:350px;
+    border:none;
+    border-bottom:1px solid #777;
+    background:transparent;
+    padding:10px;
+    outline:none;
+}
+
+.newsletter button{
+    padding:10px 20px;
+    border:1px solid #555;
+    background:white;
+    cursor:pointer;
+}
+
+
+
+.footer-creadora {
+    text-align: center;
+    padding: 30px 0;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #777;
+}
+
+.footer-creadora span {
+    font-family: "Lora", serif;
+    font-size: 18px;
+    color: #333;
+}
+
+.footer-creadora span {
+    color: #333;
+    font-weight: 600;
+}
+
+.slider{
+    width:90%;
+    max-width:1200px;
+    overflow:hidden;
+    margin:50px auto;
+}
+
+.slides{
+    display:flex;
+    gap:15px;
+    width:max-content;
+
+    animation:carrusel 30s linear infinite;
+}
+
+.slides img{
+    width:350px;
+    height:500px;
+    object-fit:cover;
+    flex-shrink:0;
+}
+
+
+
+.slides:hover{
+    animation-play-state:paused;
+}
+
+
+
+/* Dropdown */
+
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    min-width: 220px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.dropdown-menu a{
+    display: block;
+    padding: 12px 18px;
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.dropdown-menu a:hover{
+    background: #f5f5f5;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+
+.menu {
+    display: flex;
+    gap: 85px; /*  más separación entre palabras */
+    align-items: center;
+}
+
+/* contenedor */
+.dropdown {
+    position: relative;
+}
+
+/* link TIENDA */
+.dropbtn {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    display: inline-block;
+}
+
+
+/* Menú desplegable centrado debajo de TIENDA */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%); /* Lo centra justo debajo de la palabra TIENDA */
+    min-width: 210px;
+    background: white;
+    padding: 12px 0;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+    z-index: 999;
+    text-align: center; /* Centra todos los textos como en tu imagen */
+}
+
+/* Cada opción del menú */
+.dropdown-content a {
+    display: block;
+    padding: 9px 22px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    text-transform: none;
+    color: #222;
+    white-space: nowrap; /* Evita que las palabras se partan en dos líneas */
+    transition: background 0.2s, color 0.2s;
+}
+
+.dropdown-content a:hover {
+    background: #f7f7f7;
+    color: #d48aa3;
+}
+
+
+.dropdown-content a:hover {
+    background: #f2f2f2;
+}
+
+/* 👇 aparece al pasar el mouse */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.menu a {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.3px; /* Mucho más junta, como en la imagen */
+    text-transform: none; /* Quita las mayúsculas obligatorias para que se vea "Inicio", "Tienda", etc. */
+    color: black;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: #d48aa3; /* rosa elegante */
+}
+
+
+@keyframes carrusel{
+
+    from{
+        transform:translateX(0);
+    }
+
+    to{
+        transform:translateX(calc(-50% - 7.5px));
+    }
+
+}
+
+
+
+
+
+/* ====== LAYOUT CATALOGO ====== */
+.catalogo{
+    display:flex;
+    gap:60px;
+    max-width:1400px;
+    margin:40px auto;
+    padding:0 30px;
+}
+
+/* FILTROS IZQUIERDA */
+.filtros{
+    width:220px;
+}
+
+.filtros h3{
+    font-family: Georgia, serif;
+    font-size:24px;
+    font-weight:400;
+    margin-bottom:25px;
+}
+
+.linea{
+    width:100%;
+    height:1px;
+    background:#d9d9d9;
+}
+
+.filtro-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:22px 0;
+
+    font-size:18px;
+    font-family:Georgia, serif;
+}
+
+.price-filter{
+    padding-bottom:25px;
+}
+
+.slider-precio{
+    width:100%;
+    cursor:pointer;
+}
+
+.price-values{
+    display:flex;
+    justify-content:space-between;
+
+    margin-top:10px;
+
+    font-size:14px;
+    color:#666;
+}
+
+
+
+.size-header{
+    cursor:pointer;
+}
+
+.size-options{
+    display:none;
+    padding-bottom:20px;
+}
+
+.size-options.active{
+    display:block;
+}
+
+.size-options label{
+    display:block;
+    margin-bottom:10px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.size-options input{
+    margin-right:10px;
+}
+
+
+
+
+/* GRID 15 PRODUCTOS */
+.grid-productos{
+    flex:1;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+/* CARD */
+.card{
+    text-decoration:none;
+    color:black;
+}
+
+/* IMAGEN */
+.img-box{
+    position:relative;
+    overflow:hidden;
+}
+
+.img-box img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+.img-box .hover{
+    position:absolute;
+    top:0;
+    left:0;
+    opacity:0;
+    transition:0.4s;
+}
+
+.card:hover .hover{
+    opacity:1;
+}
+
+/* BOTÓN VER DETALLES */
+.ver{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    text-align:center;
+    padding:10px;
+    background:rgba(0,0,0,0.5);
+    color:white;
+    font-size:12px;
+    letter-spacing:2px;
+    opacity:0;
+    transition:0.3s;
+}
+
+.card:hover .ver{
+    opacity:1;
+}
+
+/* TEXTO */
+.text{
+    padding-top:10px;
+}
+
+.text h4{
+    font-size:13px;
+    font-weight:400;
+}
+
+.text p{
+    font-size:13px;
+}
+
+
+
+/* CONTENEDOR */
+.sort-container{
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:30px;
+}
+
+
+
+
+
+
+
+/* MENÚ */
+.sort-menu{
+    display:none;
+    position:absolute;
+    top:100%;
+    right:0;
+
+    width:240px;
+    background:white;
+
+    border:1px solid #e5e5e5;
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+
+    z-index:999;
+}
+
+
+
+
+.sort-menu a:hover{
+    background:#f7f7f7;
+}
+
+/* MOSTRAR AL PASAR EL MOUSE */
+.sort-dropdown:hover .sort-menu{
+    display:block;
+}
+
+/* SORT BY */
+
+.barra-superior{
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:25px;
+}
+/* DROPDOWN */
+.sort-dropdown{
+    position:relative;
+}
+
+/* BOTÓN */
+.sort-btn{
+    width:220px;
+    height:45px;
+
+    background:transparent;
+    border:1px solid #cfcfcf;
+
+    font-family:'Poppins', sans-serif;
+    font-size:13px;
+    letter-spacing:2px;
+
+    cursor:pointer;
+}
+
+
+/* OPCIONES */
+.sort-menu{
+    display:none;
+
+    position:absolute;
+    top:50px;
+    right:0;
+
+    width:220px;
+    background:white;
+
+    border:1px solid #ddd;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    z-index:999;
+}
+
+.sort-menu a{
+    display:block;
+    padding:12px 15px;
+    text-decoration:none;
+    color:black;
+}
+
+.sort-menu a:hover{
+    background:#f5f5f5;
+}
+
+.sort-menu.active{
+    display:block;
+}
