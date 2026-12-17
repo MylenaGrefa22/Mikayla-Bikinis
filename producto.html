@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto | Mikayla Bikinis</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="producto.css">
+</head>
+<body>
+
+    <!-- MISMO HEADER -->
+    <header>
+        <div class="logo-container">
+            <h1 class="logo">Mikayla Bikinis</h1>
+            <p>MADE IN ECUADOR</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">INICIO</a>
+            <div class="dropdown">
+                <a href="tienda.html" class="dropbtn">TIENDA</a>
+                <div class="dropdown-content">
+                    <a href="tienda.html">Todo</a>
+                    <a href="novedades-detalle.html">Novedades</a>
+                    <a href="bikinis.html">Bikinis</a>
+                    <a href="trajes.html">Trajes de baño</a>
+                    <a href="#">Enterizos</a>
+                    <a href="#">Tops</a>
+                    <a href="#">Bottoms</a>
+                    <a href="#">Salidas de playa</a>
+                    <a href="verano.html">Colección Verano</a>
+                    <a href="accesorios.html">Accesorios</a>
+                    <a href="#">Sale / Liquidación</a>
+                </div>
+            </div>
+            <a href="tallas.html">GUÍA DE TALLAS</a>
+            <a href="clientas.html">CLIENTAS</a>
+            <a href="historia.html">NUESTRA HISTORIA</a>
+        </nav>
+
+        <div class="cart-bag" id="cartBtn" title="Carrito de compras">
+            <svg width="24" height="26" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M7 8V6a5 5 0 0 1 10 0v2"/>
+                <path d="M3 8h18l-1.2 15H4.2L3 8z"/>
+            </svg>
+            <span class="cart-num" id="cartCount">0</span>
+        </div>
+    </header>
+
+    <!-- FICHA DEL PRODUCTO -->
+    <main class="prod-page">
+
+        <div class="topbar-nav">
+    <div class="breadcrumb">
+        <a href="index.html">Inicio</a>
+        <span>/</span>
+        <a href="tienda.html" id="bcCatLink">Todo</a>
+        <span>/</span>
+        <span class="actual" id="bcProdTitle">Producto</span>
+    </div>
+</div>
+
+
+
+
+        <div class="prod-layout">
+
+            <!-- Izquierda: foto grande con +, miniaturas y descripción centrada -->
+            <div class="prod-gallery">
+                <div class="prod-main-img" id="openLightbox" title="Haz clic para ampliar">
+                    <img id="mainImg" src="" alt="Bikini">
+                    <span class="zoom-plus">+</span>
+                </div>
+
+                <div class="prod-thumbs" id="thumbsBox"></div>
+
+                <div class="prod-desc">
+                    <p id="prodDescText"></p>
+                </div>
+            </div>
+
+            <!-- Derecha: título, precio, talla, color, cantidad, Add to Cart y redes -->
+            <div class="prod-info">
+                <h1 id="prodTitle">Bikini Tropical</h1>
+                <p class="prod-price" id="prodPrice">US$ 39.99</p>
+
+                <label for="prodSize" class="prod-label">Size (optional)</label>
+                <select id="prodSize" class="prod-select">
+                    <option value="">Select</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                </select>
+
+                <span class="prod-label">Color (optional)</span>
+                <div class="color-circles" id="colorCircles"></div>
+
+                <span class="prod-label">Quantity *</span>
+                <div class="qty-wrap">
+                    <button type="button" id="qtyMinus">-</button>
+                    <input type="number" id="qtyInput" value="1" min="1" readonly>
+                    <button type="button" id="qtyPlus">+</button>
+                </div>
+
+                <button type="button" class="btn-add-pill" id="addToCartBtn">Add to Cart</button>
+
+                <div class="share-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- VISOR EN PANTALLA GRANDE (SEGUNDA IMAGEN) -->
+    <div class="prod-lightbox" id="prodLightbox">
+        <button type="button" class="lb-close" id="lbClose">&times;</button>
+        <button type="button" class="lb-arrow left" id="lbPrev">&#10094;</button>
+
+        <div class="lb-center">
+            <img id="lbImg" src="" alt="Vista ampliada">
+            <div class="lb-dots" id="lbDots"></div>
+        </div>
+
+        <button type="button" class="lb-arrow right" id="lbNext">&#10095;</button>
+    </div>
+
+    <script src="producto.js"></script>
+</body>
+</html>

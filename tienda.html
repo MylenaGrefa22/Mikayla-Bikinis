@@ -1,62 +1,273 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>catalogo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo | Mikayla Bikinis</title>
 
-<link rel="stylesheet" href="catalogo.css">
+    <!-- Fuentes limpias: DM Sans (menú y precios) y Playfair Display (títulos) -->
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tienda.css">
 </head>
-
 <body>
 
-
-
-<header>
-
-    <div class="logo-container">
-        <h1 class="logo">Mikayla Bikinis</h1>
-        <p>MADE IN ECUADOR</p>
-    </div>
-
-    <nav class="menu">
-        <a href="index.html">INICIO</a>
-
-        <div class="dropdown">
-
-            <a href="tienda.html" class="dropbtn">TIENDA</a>
-
-                    <div class="dropdown-content">
-            <a href="tienda.html">Todo</a>
-            <a href="coleccion-principal1.html">Novedades</a>
-            <a href="bikinis.html">Bikinis</a>
-            <a href="trajes.html">Trajes de baño</a>
-            <a href="#">Enterizos</a>
-            <a href="#">Tops</a>
-            <a href="#">Bottoms</a>
-            <a href="#">Salidas de playa</a>
-            <a href="verano.html">Colección Verano</a>
-            <a href="accesorios.html">Accesorios</a>
-            <a href="#">Sale / Liquidación</a>
+    <!-- MISMO HEADER -->
+    <header>
+        <div class="logo-container">
+            <h1 class="logo">Mikayla Bikinis</h1>
+            <p>MADE IN ECUADOR</p>
         </div>
 
+        <nav class="menu">
+            <a href="index.html">INICIO</a>
 
+            <div class="dropdown">
+                <a href="tienda.html" class="dropbtn">TIENDA</a>
+                <div class="dropdown-content">
+                    <a href="tienda.html">Todo</a>
+                    <a href="novedades-detalle.html">Novedades</a>
+                    <a href="bikinis.html">Bikinis</a>
+                    <a href="trajes.html">Trajes de baño</a>
+                    <a href="#">Enterizos</a>
+                    <a href="#">Tops</a>
+                    <a href="#">Bottoms</a>
+                    <a href="#">Salidas de playa</a>
+                    <a href="verano.html">Colección Verano</a>
+                    <a href="accesorios.html">Accesorios</a>
+                    <a href="#">Sale / Liquidación</a>
+                </div>
+            </div>
+
+            <a href="tallas.html">GUÍA DE TALLAS</a>
+            <a href="clientas.html">CLIENTAS</a>
+            <a href="historia.html">NUESTRA HISTORIA</a>
+        </nav>
+
+        <div class="cart-bag" id="cartBtn" title="Carrito de compras">
+            <svg width="24" height="26" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M7 8V6a5 5 0 0 1 10 0v2"/>
+                <path d="M3 8h18l-1.2 15H4.2L3 8z"/>
+            </svg>
+            <span class="cart-num" id="cartCount">0</span>
         </div>
+    </header>
 
-        <a href="catalogo.html">CATÁLOGO</a>
-        <a href="clientas.html">CLIENTAS</a>
-        <a href="historia.html">NUESTRA HISTORIA</a>
+    <!-- CUADRÍCULA DE 2 COLUMNAS GRANDES -->
+    <main class="tienda-page">
 
-    </nav>
 
-    <div class="cart">
-        🛒 Cart 0
+        <div class="topbar-nav">
+    <div class="breadcrumb">
+        <a href="index.html">Inicio</a>
+        <span>/</span>
+        <span class="actual">Todo</span>
     </div>
+</div>
 
-</header>
+
+
+
+        <section class="tienda-grid">
+
+            <!-- Producto 1 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen1.jpg" class="img-default" alt="Bikini Tropical">
+                    <img src="imagenes/imagen2.jpg" class="img-hover" alt="Bikini Tropical">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Tropical</h3>
+                    <p>US$ 39.99</p>
+                </div>
+            </a>
+
+            <!-- Producto 2 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen2.jpg" class="img-default" alt="Bikini Ocean">
+                    <img src="imagenes/imagen3.jpg" class="img-hover" alt="Bikini Ocean">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Ocean</h3>
+                    <p>US$ 42.99</p>
+                </div>
+            </a>
+
+            <!-- Producto 3 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen3.jpg" class="img-default" alt="Bikini Sunset">
+                    <img src="imagenes/imagen4.jpg" class="img-hover" alt="Bikini Sunset">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Sunset</h3>
+                    <p>US$ 44.99</p>
+                </div>
+            </a>
+
+            <!-- Producto 4 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+ <!-- Producto 5 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen3.jpg" class="img-default" alt="Bikini Sunset">
+                    <img src="imagenes/imagen4.jpg" class="img-hover" alt="Bikini Sunset">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Sunset</h3>
+                    <p>US$ 44.99</p>
+                </div>
+            </a>
+
+            <!-- Producto 6 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+
+                <!-- Producto 7 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+
+                <!-- Producto 8 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+
+                <!-- Producto 9 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+
+                <!-- Producto 10 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+
+                <!-- Producto 11-->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+
+                <!-- Producto 12 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+
+                <!-- Producto 13 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+<!-- Producto 14 -->
+            <a href="producto.html" class="tienda-card">
+                <div class="tienda-img-box">
+                    <img src="imagenes/imagen4.jpg" class="img-default" alt="Bikini Coral">
+                    <img src="imagenes/imagen5.jpg" class="img-hover" alt="Bikini Coral">
+                    <div class="quick-view-bar">Quick View</div>
+                </div>
+                <div class="tienda-info">
+                    <h3>Bikini Coral</h3>
+                    <p>US$ 36.99</p>
+                </div>
+            </a>
+            <!-- Para agregar más productos, solo copia y pega otro <a class="tienda-card"> aquí -->
+
+
+
+
+
+
+
+        </section>
+    </main>
+
 </body>
+</html>

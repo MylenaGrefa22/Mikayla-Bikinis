@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novedades | Mikayla Bikinis</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="novedades.css">
+</head>
+<body>
+
+    <!-- MISMO HEADER -->
+    <header>
+        <div class="logo-container">
+            <h1 class="logo">Mikayla Bikinis</h1>
+            <p>MADE IN ECUADOR</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <div class="dropdown">
+                <a href="tienda.html" class="dropbtn">Tienda</a>
+                <div class="dropdown-content">
+                    <a href="tienda.html">Todo</a>
+                    <a href="novedades-detalle.html">Novedades</a>
+                    <a href="bikinis.html">Bikinis</a>
+                    <a href="trajes.html">Trajes de baño</a>
+                    <a href="#">Enterizos</a>
+                    <a href="#">Tops</a>
+                    <a href="#">Bottoms</a>
+                    <a href="#">Salidas de playa</a>
+                    <a href="verano.html">Colección Verano</a>
+                    <a href="accesorios.html">Accesorios</a>
+                    <a href="#">Sale / Liquidación</a>
+                </div>
+            </div>
+            <a href="tallas.html">Tallas</a>
+            <a href="clientas.html">Clientas</a>
+            <a href="historia.html">Nuestra Historia</a>
+        </nav>
+
+        <div class="cart-bag" id="cartBtn" title="Carrito de compras">
+            <svg width="24" height="26" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M7 8V6a5 5 0 0 1 10 0v2"/>
+                <path d="M3 8h18l-1.2 15H4.2L3 8z"/>
+            </svg>
+            <span class="cart-num" id="cartCount">0</span>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="nov-page">
+
+        <!-- BARRA SUPERIOR: BREADCRUMB + ANTERIOR / SIGUIENTE -->
+        <div class="nov-topbar">
+            <div class="nov-breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span>/</span>
+                <a href="novedades-detalle.html">Novedades</a>
+                <span>/</span>
+                <span class="actual" id="bcTitle">Producto</span>
+            </div>
+
+            <div class="nov-prev-next">
+                <a href="#" id="prevProd">&lsaquo; Anterior</a>
+                <span class="sep">|</span>
+                <a href="#" id="nextProd">Siguiente &rsaquo;</a>
+            </div>
+        </div>
+
+        <!-- DISEÑO 2 COLUMNAS -->
+        <div class="nov-layout">
+
+            <!-- Izquierda: foto grande, miniaturas a la izquierda y descripción centrada -->
+            <div class="nov-gallery">
+                <div class="nov-main-img" id="openLightbox" title="Haz clic para ampliar">
+                    <img id="mainImg" src="" alt="Novedad Mikayla Bikinis">
+                    <span class="zoom-plus">+</span>
+                </div>
+
+                <div class="nov-thumbs" id="thumbsBox"></div>
+
+                <div class="nov-desc">
+                    <p id="prodDescText"></p>
+                </div>
+            </div>
+
+            <!-- Derecha: info del producto -->
+            <div class="nov-info">
+                <h1 id="prodTitle">Bikini</h1>
+                <p class="nov-price" id="prodPrice">US$ 0.00</p>
+
+                <label for="prodSize" class="nov-label">Talla (opcional)</label>
+                <select id="prodSize" class="nov-select">
+                    <option value="">Seleccionar</option>
+                    <option value="XS">XS</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                </select>
+
+                <span class="nov-label">Color (opcional)</span>
+                <div class="color-circles" id="colorCircles"></div>
+
+                <span class="nov-label">Cantidad *</span>
+                <div class="qty-wrap">
+                    <button type="button" id="qtyMinus">-</button>
+                    <input type="number" id="qtyInput" value="1" min="1" readonly>
+                    <button type="button" id="qtyPlus">+</button>
+                </div>
+
+                <button type="button" class="btn-add-pill" id="addToCartBtn">Add to Cart</button>
+
+                <div class="share-icons">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" title="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" title="X"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- VISOR EN PANTALLA GRANDE (LIGHTBOX) -->
+    <div class="nov-lightbox" id="prodLightbox">
+        <button type="button" class="lb-close" id="lbClose">&times;</button>
+        <button type="button" class="lb-arrow left" id="lbPrev">&#10094;</button>
+
+        <div class="lb-center">
+            <img id="lbImg" src="" alt="Vista ampliada">
+            <div class="lb-dots" id="lbDots"></div>
+        </div>
+
+        <button type="button" class="lb-arrow right" id="lbNext">&#10095;</button>
+    </div>
+
+    <script src="novedades.js"></script>
+</body>
+</html>
